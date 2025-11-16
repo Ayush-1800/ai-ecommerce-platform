@@ -1,0 +1,73 @@
+PS C:\Users\ADMIN\Desktop\ai-ecommerce-platform> docker cp .\ml-services\recommendation-service\train_model.py recommendation-service:/app/train_model.py
+Successfully copied 6.14kB to recommendation-service:/app/train_model.py
+PS C:\Users\ADMIN\Desktop\ai-ecommerce-platform> docker compose exec -T recommendation-service python /app/train_model.py
+🎯 Training Recommendation Model...
+✅ Loaded 68 interactions
+✅ Loaded 100 products
+✅ Built interaction matrix: (10, 30)
+🔄 Training model (this may take a few minutes)...
+Epoch 0
+Epoch 1
+Epoch 2
+Epoch 3
+Epoch 4
+Epoch 5
+Epoch 6
+Epoch 7
+Epoch 8
+Epoch 9
+Epoch 10
+Epoch 11
+Epoch 12
+Epoch 13
+Epoch 14
+Epoch 15
+Epoch 16
+Epoch 17
+Epoch 18
+Epoch 19
+Epoch 20
+Epoch 21
+Epoch 22
+Epoch 23
+Epoch 24
+Epoch 25
+Epoch 26
+Epoch 27
+Epoch 28
+Epoch 29
+✅ Training Precision@5: 0.6000
+✅ Training Recall@5: 0.4619
+✅ Model saved successfully!
+
+🎯 Top 10 recommendations for user U001:
+  1. Product ID: 1 (score: 0.9398)
+  2. Product ID: 2 (score: 0.7353)
+  3. Product ID: 12 (score: 0.5613)
+  4. Product ID: 17 (score: -0.4558)
+  5. Product ID: 5 (score: -0.5222)
+  6. Product ID: 10 (score: -0.5311)
+  7. Product ID: 4 (score: -0.5340)
+  8. Product ID: 40 (score: -0.5934)
+  9. Product ID: 41 (score: -0.6074)
+  10. Product ID: 16 (score: -0.6214)
+
+
+PS C:\Users\ADMIN\Desktop\ai-ecommerce-platform> docker compose exec -T pricing-service python /app/train_model.py
+💰 Training Pricing Model...
+✅ Training set: 10 samples
+✅ Test set: 3 samples
+🔄 Training model...
+✅ MSE: 20653.6962
+✅ R² Score: 0.8569
+
+📊 Feature Importance:
+            feature    importance
+3        cost_price  3.352321e-01
+1   inventory_level  3.206077e-01
+2  competitor_price  2.667074e-01
+0      demand_score  5.258107e-02
+4      market_trend  2.487099e-02
+5     season_factor  7.874005e-07
+✅ Pricing model saved!
+

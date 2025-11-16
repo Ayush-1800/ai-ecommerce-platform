@@ -1,0 +1,122 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:7.0
+    container_name: ecommerce-mongo
+    restart: always
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: admin123
+    volumes:
+      - mongodb_data:/data/db
+      - ./database/seeds:/docker-entrypoint-initdb.d
+    networks:
+      - ecommerce-network
+
+  backend:
+    build: ./backend
+    container_name: ecommerce-backend
+    restart: always
+    ports:
+      - "5001:5001"
+    depends_on:
+      - mongodb
+      - recommendation-service
+      - pricing-service
+      - forecasting-service
+      - voice-service
+    environment:
+      - NODE_ENV=production
+      - PORT=5001
+      - MONGODB_URI=mongodb://admin:admin123@mongodb:27017/ai-ecommerce?authSource=admin
+      - JWT_SECRET=your-secret-key-change-in-production
+      - ML_RECOMMEND_URL=http://recommendation-service:8001
+      - ML_PRICING_URL=http://pricing-service:8002
+      - ML_FORECAST_URL=http://forecasting-service:8003
+      - ML_VOICE_URL=http://voice-service:8004
+    volumes:
+      - ./database/seeds:/app/database/seeds/data
+    networks:
+      - ecommerce-network
+
+  recommendation-service:
+    build: ./ml-services/recommendation-service
+    container_name: ml-recommendation
+    restart: always
+    ports:
+      - "8001:8001"
+    environment:
+      - FLASK_ENV=production
+      - DATA_DIR=/app/data
+      - MODEL_PATH=/app/models/saved_models
+    volumes:
+      - ml_models:/app/models/saved_models
+      - ./database/datasets:/app/data:ro
+    networks:
+      - ecommerce-network
+
+  pricing-service:
+    build: ./ml-services/pricing-service
+    container_name: ml-pricing
+    restart: always
+    ports:
+      - "8002:8002"
+    environment:
+      - FLASK_ENV=production
+      - DATA_DIR=/app/data
+    networks:
+      - ecommerce-network
+    volumes:
+      - ./database/datasets:/app/data:ro
+
+  forecasting-service:
+    build: ./ml-services/forecasting-service
+    container_name: ml-forecasting
+    restart: always
+    ports:
+      - "8003:8003"
+    environment:
+      - FLASK_ENV=production
+      - DATA_DIR=/app/data
+    networks:
+      - ecommerce-network
+    volumes:
+      - ./database/datasets:/app/data:ro
+
+  voice-service:
+    build: ./ml-services/voice-service
+    container_name: ml-voice
+    restart: always
+    ports:
+      - "8004:8004"
+    environment:
+      - FLASK_ENV=production
+    networks:
+      - ecommerce-network
+    volumes:
+      - ./database/datasets:/app/data:ro
+
+  frontend:
+    build: ./frontend
+    container_name: ecommerce-frontend
+    restart: always
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    environment:
+      - REACT_APP_API_URL=http://localhost:5001/api
+      - REACT_APP_ML_URL=http://localhost:8000
+    networks:
+      - ecommerce-network
+
+networks:
+  ecommerce-network:
+    driver: bridge
+
+volumes:
+  mongodb_data:
+  ml_models:

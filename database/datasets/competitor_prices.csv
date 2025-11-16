@@ -1,0 +1,16 @@
+# Competitor pricing data for dynamic pricing
+
+product_id,competitor_1,competitor_2,competitor_3,avg_competitor_price,our_price,price_position
+1,749.99,769.99,759.99,759.99,799.99,higher
+2,979.99,999.99,989.99,989.99,999.99,competitive
+3,389.99,399.99,379.99,389.99,399.99,higher
+4,1449.99,1499.99,1479.99,1476.66,1499.99,higher
+5,1949.99,1999.99,1979.99,1976.66,1999.99,higher
+16,0.69,0.75,0.72,0.72,0.79,higher
+17,1.19,1.29,1.25,1.24,1.29,competitive
+23,4.79,4.99,4.89,4.89,4.99,competitive
+29,5.49,5.99,5.79,5.76,5.99,higher
+51,2.99,3.49,3.29,3.26,3.49,higher
+52,10.99,11.99,11.49,11.49,11.99,higher
+54,7.99,8.99,8.49,8.49,8.99,higher
+55,11.99,12.99,12.49,12.49,12.99,higher

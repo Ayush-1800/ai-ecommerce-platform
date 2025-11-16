@@ -1,0 +1,103 @@
+# Complete product catalog for Electronics, Grocery, and Daily Usage
+
+product_id,name,category,subcategory,base_price,brand,description,weight_kg,stock_quantity,supplier_id,reorder_level,popularity_score,rating_avg,total_reviews
+1,Samsung Galaxy S23,Electronics,Smartphones,799.99,Samsung,Latest flagship smartphone with 5G,0.168,45,SUP001,10,95,4.6,2847
+2,iPhone 14 Pro,Electronics,Smartphones,999.99,Apple,Premium iPhone with A16 Bionic chip,0.206,32,SUP002,10,98,4.8,5632
+3,Sony WH-1000XM5,Electronics,Audio,399.99,Sony,Premium noise-canceling headphones,0.25,78,SUP003,15,88,4.7,1923
+4,Dell XPS 15,Electronics,Laptops,1499.99,Dell,High-performance laptop for professionals,1.8,23,SUP001,5,82,4.5,876
+5,MacBook Pro 14,Electronics,Laptops,1999.99,Apple,M2 Pro chip professional laptop,1.6,18,SUP002,5,91,4.9,1456
+6,LG OLED TV 55,Electronics,Television,1299.99,LG,4K OLED Smart TV 55 inch,18.5,12,SUP004,3,76,4.6,543
+7,Bose SoundLink,Electronics,Audio,149.99,Bose,Portable Bluetooth speaker,0.68,156,SUP003,30,84,4.5,2134
+8,Canon EOS R6,Electronics,Cameras,2499.99,Canon,Professional mirrorless camera,0.68,8,SUP005,3,67,4.8,234
+9,Nikon Z6 II,Electronics,Cameras,1999.99,Nikon,Full-frame mirrorless camera,0.705,11,SUP005,3,71,4.7,189
+10,iPad Air,Electronics,Tablets,599.99,Apple,Lightweight tablet with M1 chip,0.461,67,SUP002,15,89,4.6,1834
+11,Samsung Tab S8,Electronics,Tablets,699.99,Samsung,Android tablet with S Pen,0.503,54,SUP001,15,78,4.4,967
+12,Logitech MX Master 3,Electronics,Accessories,99.99,Logitech,Ergonomic wireless mouse,0.141,234,SUP006,50,86,4.7,3421
+13,Mechanical Keyboard RGB,Electronics,Accessories,129.99,Corsair,Gaming mechanical keyboard,1.1,89,SUP006,20,79,4.5,1567
+14,USB-C Hub 7-in-1,Electronics,Accessories,49.99,Anker,Multi-port USB-C adapter,0.085,456,SUP006,100,92,4.6,5234
+15,Portable SSD 1TB,Electronics,Storage,119.99,Samsung,High-speed external SSD,0.058,178,SUP001,30,88,4.8,2876
+16,Organic Bananas,Grocery,Fruits,0.79,Fresh Farms,Fresh organic bananas per lb,0.453,850,SUP010,200,94,4.5,12453
+17,Red Apples,Grocery,Fruits,1.29,Nature's Best,Crisp red apples per lb,0.453,720,SUP010,150,92,4.6,9876
+18,Avocados,Grocery,Fruits,1.99,Fresh Farms,Ripe avocados pack of 4,0.8,450,SUP010,100,89,4.4,6543
+19,Strawberries 1lb,Grocery,Fruits,3.99,Berry Fresh,Fresh strawberries container,0.453,340,SUP010,80,87,4.5,5432
+20,Blueberries,Grocery,Fruits,4.99,Berry Fresh,Organic blueberries 6oz,0.17,290,SUP010,70,85,4.6,4321
+21,Oranges,Grocery,Fruits,0.99,Citrus Co,Fresh oranges per lb,0.453,680,SUP010,150,91,4.5,8765
+22,Grapes Seedless,Grocery,Fruits,2.99,Vineyard Select,Seedless green grapes 2lb,0.907,380,SUP010,90,88,4.4,5678
+23,Organic Milk Gallon,Grocery,Dairy,4.99,Dairy Fresh,Organic whole milk 1 gallon,3.78,420,SUP011,100,93,4.7,8934
+24,Greek Yogurt,Grocery,Dairy,1.49,Chobani,Plain Greek yogurt 6oz,0.17,680,SUP011,150,90,4.6,7654
+25,Cheddar Cheese,Grocery,Dairy,3.99,Kraft,Sharp cheddar cheese 8oz,0.227,340,SUP011,80,87,4.5,4567
+26,Butter Unsalted,Grocery,Dairy,4.49,Land O Lakes,Unsalted butter 1lb,0.453,270,SUP011,60,84,4.6,3456
+27,Eggs Large Dozen,Grocery,Dairy,3.29,Farm Fresh,Grade A large eggs 12 count,0.68,890,SUP011,200,96,4.7,11234
+28,Cream Cheese,Grocery,Dairy,2.99,Philadelphia,Original cream cheese 8oz,0.227,450,SUP011,100,88,4.5,6789
+29,Chicken Breast,Grocery,Meat,5.99,Tyson,Boneless chicken breast per lb,0.453,560,SUP012,120,91,4.6,7890
+30,Ground Beef 90/10,Grocery,Meat,6.99,Certified Angus,Lean ground beef per lb,0.453,480,SUP012,100,89,4.5,6543
+31,Salmon Fillet,Grocery,Meat,12.99,Wild Alaskan,Fresh salmon fillet per lb,0.453,230,SUP012,50,86,4.7,3456
+32,Pork Chops,Grocery,Meat,4.99,Premium Pork,Boneless pork chops per lb,0.453,340,SUP012,80,84,4.4,4567
+33,Turkey Ground,Grocery,Meat,5.49,Jennie-O,Lean ground turkey per lb,0.453,290,SUP012,70,83,4.5,3890
+34,Whole Wheat Bread,Grocery,Bakery,2.99,Nature's Own,100% whole wheat loaf,0.567,670,SUP013,150,92,4.6,8765
+35,Bagels Pack,Grocery,Bakery,3.99,Thomas,Plain bagels 6 pack,0.567,450,SUP013,100,88,4.5,5678
+36,Croissants,Grocery,Bakery,4.99,French Baker,Butter croissants 4 pack,0.34,280,SUP013,60,85,4.6,3456
+37,Sourdough Bread,Grocery,Bakery,4.49,Artisan Bakery,Fresh sourdough loaf,0.68,340,SUP013,80,87,4.7,4567
+38,Brown Rice 5lb,Grocery,Pantry,6.99,Uncle Ben's,Long grain brown rice,2.27,450,SUP014,100,89,4.6,6789
+39,Pasta Penne,Grocery,Pantry,1.99,Barilla,Penne pasta 1lb,0.453,780,SUP014,180,93,4.5,9876
+40,Olive Oil,Grocery,Pantry,12.99,Bertolli,Extra virgin olive oil 750ml,0.8,340,SUP014,80,90,4.7,5432
+41,Canned Tomatoes,Grocery,Pantry,1.49,Hunt's,Crushed tomatoes 28oz,0.85,890,SUP014,200,91,4.5,7654
+42,Black Beans Can,Grocery,Pantry,0.99,Goya,Black beans 15oz,0.453,670,SUP014,150,88,4.4,6543
+43,Peanut Butter,Grocery,Pantry,4.99,Jif,Creamy peanut butter 28oz,0.85,560,SUP014,120,92,4.6,8901
+44,Honey Organic,Grocery,Pantry,8.99,Nature Nate's,Raw organic honey 32oz,1.36,290,SUP014,70,87,4.7,3456
+45,Cereal Cheerios,Grocery,Pantry,4.49,General Mills,Original Cheerios 18oz,0.567,670,SUP014,150,90,4.5,7890
+46,Orange Juice,Grocery,Beverages,3.99,Tropicana,100% orange juice 52oz,1.8,560,SUP015,120,91,4.6,6789
+47,Almond Milk,Grocery,Beverages,3.49,Silk,Unsweetened almond milk 64oz,2.2,480,SUP015,100,89,4.7,5678
+48,Green Tea,Grocery,Beverages,5.99,Lipton,Green tea 100 bags,0.227,340,SUP015,80,86,4.5,4567
+49,Coffee Beans,Grocery,Beverages,12.99,Starbucks,Pike Place roast 12oz,0.34,420,SUP015,90,93,4.7,8901
+50,Sparkling Water,Grocery,Beverages,4.99,La Croix,Sparkling water 12 pack,5.4,560,SUP015,120,88,4.5,6543
+51,Dish Soap,Daily Usage,Cleaning,3.49,Dawn,Ultra dishwashing liquid 24oz,0.8,780,SUP020,180,92,4.6,9876
+52,Laundry Detergent,Daily Usage,Cleaning,11.99,Tide,HE laundry detergent 64 loads,3.2,450,SUP020,100,94,4.7,7654
+53,All-Purpose Cleaner,Daily Usage,Cleaning,4.99,Lysol,Multi-surface cleaner 32oz,1.1,560,SUP020,120,90,4.6,5678
+54,Paper Towels,Daily Usage,Paper,8.99,Bounty,Paper towels 6 mega rolls,2.5,670,SUP020,150,93,4.5,8765
+55,Toilet Paper,Daily Usage,Paper,12.99,Charmin,Ultra soft 12 mega rolls,4.5,890,SUP020,200,95,4.6,11234
+56,Trash Bags,Daily Usage,Cleaning,9.99,Glad,Kitchen trash bags 80 count,2.1,560,SUP020,120,91,4.5,6789
+57,Sponges Pack,Daily Usage,Cleaning,3.99,Scotch-Brite,Non-scratch sponges 6 pack,0.227,780,SUP020,180,88,4.4,5432
+58,Shampoo,Daily Usage,Personal Care,6.99,Pantene,Pro-V shampoo 25.4oz,0.85,560,SUP021,120,90,4.6,7890
+59,Conditioner,Daily Usage,Personal Care,6.99,Pantene,Pro-V conditioner 25.4oz,0.85,480,SUP021,100,89,4.6,6543
+60,Body Wash,Daily Usage,Personal Care,5.49,Dove,Moisturizing body wash 22oz,0.75,670,SUP021,150,91,4.7,8765
+61,Toothpaste,Daily Usage,Personal Care,3.99,Colgate,Total toothpaste 6oz,0.227,890,SUP021,200,93,4.6,9876
+62,Toothbrush Pack,Daily Usage,Personal Care,4.99,Oral-B,Soft toothbrush 4 pack,0.113,670,SUP021,150,89,4.5,6789
+63,Deodorant,Daily Usage,Personal Care,4.49,Dove,Antiperspirant deodorant,0.113,780,SUP021,180,90,4.6,7654
+64,Hand Soap,Daily Usage,Personal Care,2.99,Softsoap,Liquid hand soap 11.25oz,0.4,890,SUP021,200,92,4.5,8901
+65,Lotion,Daily Usage,Personal Care,7.99,Cetaphil,Daily moisturizer 16oz,0.567,450,SUP021,100,88,4.7,5678
+66,Razors Pack,Daily Usage,Personal Care,12.99,Gillette,Fusion5 razors 4 pack,0.113,340,SUP021,80,87,4.6,4567
+67,Shaving Cream,Daily Usage,Personal Care,3.99,Barbasol,Original shaving cream 11oz,0.4,560,SUP021,120,85,4.4,5432
+68,Cotton Swabs,Daily Usage,Personal Care,2.49,Q-tips,Cotton swabs 500 count,0.227,780,SUP021,180,90,4.5,6789
+69,Facial Tissues,Daily Usage,Paper,2.99,Kleenex,Facial tissue 144 count,0.34,890,SUP021,200,91,4.5,7890
+70,Aluminum Foil,Daily Usage,Kitchen,3.99,Reynolds,Aluminum foil 75 sq ft,0.34,670,SUP022,150,89,4.6,5678
+71,Plastic Wrap,Daily Usage,Kitchen,3.49,Glad,Cling wrap 200 sq ft,0.227,560,SUP022,120,87,4.5,4567
+72,Ziplock Bags,Daily Usage,Kitchen,4.99,Ziploc,Gallon freezer bags 38 count,0.34,780,SUP022,180,92,4.6,7654
+73,Food Storage,Daily Usage,Kitchen,8.99,Rubbermaid,Container set 10 piece,1.2,340,SUP022,80,88,4.7,3456
+74,Dish Sponges,Daily Usage,Kitchen,4.49,O-Cedar,Non-scratch sponges 8 pack,0.227,670,SUP022,150,86,4.4,4567
+75,Light Bulbs LED,Daily Usage,Home,12.99,Philips,LED bulbs 60W 8 pack,0.453,450,SUP023,100,90,4.7,5678
+76,Batteries AA,Daily Usage,Home,9.99,Energizer,AA batteries 24 pack,0.453,560,SUP023,120,91,4.6,6789
+77,Extension Cord,Daily Usage,Home,14.99,GE,6 outlet surge protector,0.68,340,SUP023,80,88,4.6,3456
+78,Air Freshener,Daily Usage,Home,3.99,Febreze,Air freshener spray 8.8oz,0.3,670,SUP023,150,87,4.5,5432
+79,Candles Pack,Daily Usage,Home,8.99,Yankee Candle,Scented candles 3 pack,0.68,340,SUP023,80,85,4.6,3890
+80,Matches,Daily Usage,Home,1.99,Diamond,Strike matches 300 count,0.113,890,SUP023,200,84,4.3,4567
+81,Vacuum Bags,Daily Usage,Cleaning,7.99,Hoover,Type Y vacuum bags 3 pack,0.227,340,SUP020,80,86,4.5,2345
+82,Mop Refills,Daily Usage,Cleaning,5.99,Swiffer,WetJet mop pads 20 count,0.34,450,SUP020,100,88,4.6,3456
+83,Disinfectant Spray,Daily Usage,Cleaning,5.49,Lysol,Disinfectant spray 19oz,0.65,560,SUP020,120,91,4.7,6789
+84,Bleach,Daily Usage,Cleaning,3.99,Clorox,Regular bleach 121oz,4.2,670,SUP020,150,89,4.5,5678
+85,Glass Cleaner,Daily Usage,Cleaning,3.49,Windex,Glass cleaner 23oz,0.8,560,SUP020,120,87,4.5,4567
+86,Pet Food Dog,Daily Usage,Pet Care,29.99,Purina,Dog chow 18lb,8.16,230,SUP024,50,88,4.6,3456
+87,Pet Food Cat,Daily Usage,Pet Care,19.99,Friskies,Cat food variety 24 pack,6.8,280,SUP024,60,87,4.5,3890
+88,Cat Litter,Daily Usage,Pet Care,12.99,Tidy Cats,Clumping litter 20lb,9.07,340,SUP024,80,90,4.6,5432
+89,Dog Treats,Daily Usage,Pet Care,8.99,Milk-Bone,Dog biscuits 24oz,0.68,450,SUP024,100,86,4.5,4567
+90,Pet Waste Bags,Daily Usage,Pet Care,6.99,AmazonBasics,Dog waste bags 300 count,0.453,560,SUP024,120,89,4.4,3456
+91,Baby Diapers,Daily Usage,Baby Care,34.99,Pampers,Swaddlers size 3 124 count,4.5,340,SUP025,80,93,4.7,6789
+92,Baby Wipes,Daily Usage,Baby Care,11.99,Huggies,Unscented wipes 560 count,2.5,450,SUP025,100,92,4.6,5678
+93,Baby Formula,Daily Usage,Baby Care,29.99,Enfamil,Infant formula 22.2oz,0.68,280,SUP025,60,91,4.7,4567
+94,Baby Food Pouches,Daily Usage,Baby Care,12.99,Gerber,Organic pouches 16 pack,1.8,340,SUP025,80,89,4.5,3890
+95,Diaper Cream,Daily Usage,Baby Care,6.99,Desitin,Maximum strength 4oz,0.227,450,SUP025,100,88,4.6,3456
+96,Notebook College,Daily Usage,Office,4.99,Mead,Spiral notebook 5 subject,0.68,560,SUP026,120,87,4.5,4567
+97,Pens Pack,Daily Usage,Office,6.99,BIC,Ballpoint pens 24 pack,0.227,670,SUP026,150,90,4.6,5678
+98,Printer Paper,Daily Usage,Office,8.99,Hammersmith,Copy paper 500 sheets,2.5,450,SUP026,100,89,4.5,5432
+99,Stapler,Daily Usage,Office,7.99,Swingline,Desktop stapler,0.34,340,SUP026,80,86,4.5,3456
+100,Tape Dispenser,Daily Usage,Office,3.99,Scotch,Desktop tape dispenser,0.227,560,SUP026,120,85,4.4,4567

@@ -1,0 +1,18 @@
+# User demographic and preference data
+
+user_id,age,gender,location,income_bracket,preferred_categories,avg_order_value,purchase_frequency,member_since
+U001,28,M,New York,50-75k,Electronics,850.00,monthly,2023-03-15
+U002,34,F,Los Angeles,75-100k,Grocery,120.00,weekly,2023-01-20
+U003,42,F,Chicago,40-50k,Daily Usage,85.00,bi-weekly,2023-05-10
+U004,25,M,Houston,30-40k,Electronics,425.00,quarterly,2023-07-22
+U005,38,M,Phoenix,60-75k,Grocery,95.00,weekly,2023-02-14
+U006,45,M,Philadelphia,50-60k,Daily Usage,110.00,monthly,2023-04-18
+U007,31,F,San Antonio,80-100k,Electronics,1250.00,bi-monthly,2023-06-05
+U008,29,F,San Diego,45-55k,Grocery,135.00,weekly,2023-08-12
+U009,36,M,Dallas,55-70k,Daily Usage,95.00,bi-weekly,2023-03-28
+U010,27,M,San Jose,70-90k,Electronics,1800.00,quarterly,2023-09-03
+U011,33,F,Austin,60-75k,Grocery,105.00,weekly,2023-02-25
+U012,41,M,Jacksonville,45-55k,Daily Usage,88.00,monthly,2023-07-15
+U013,26,F,Fort Worth,35-45k,Electronics,520.00,quarterly,2023-05-20
+U014,39,F,Columbus,55-65k,Grocery,115.00,weekly,2023-04-08
+U015,44,M,Charlotte,65-80k,Daily Usage,125.00,bi-weekly,2023-06-18

@@ -1,0 +1,25 @@
+# Voice command training data
+
+
+
+command_text,intent,entities,category_filter,action
+show me electronics,filter_category,electronics,Electronics,filter
+find smartphones,search_product,smartphones,Electronics,search
+search for laptops,search_product,laptops,Electronics,search
+show grocery items,filter_category,grocery,Grocery,filter
+find organic bananas,search_product,organic bananas,Grocery,search
+what's in my cart,view_cart,none,none,navigate_cart
+add to cart,add_to_cart,none,none,add_cart
+show me cleaning products,filter_category,cleaning,Daily Usage,filter
+find dish soap,search_product,dish soap,Daily Usage,search
+recommend something,get_recommendations,none,none,recommend
+show me deals,filter_deals,none,none,filter_deals
+find headphones,search_product,headphones,Electronics,search
+show dairy products,filter_category,dairy,Grocery,filter
+search for shampoo,search_product,shampoo,Daily Usage,search
+what are today's offers,filter_deals,none,none,filter_deals
+show me cameras,search_product,cameras,Electronics,search
+find fresh fruits,filter_category,fruits,Grocery,filter
+buy toilet paper,search_product,toilet paper,Daily Usage,search
+recommend electronics,get_recommendations,electronics,Electronics,recommend
+show my orders,view_orders,none,none,navigate_orders

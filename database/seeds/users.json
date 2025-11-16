@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Admin User",
+    "email": "admin@ecommerce.com",
+    "password": "admin123",
+    "role": "admin",
+    "phone": "+1-555-0001",
+    "address": "123 Admin Street, Tech City, TC 12345"
+  },
+  {
+    "name": "Ayush Patil",
+    "email": "ayush@user.com",
+    "password": "user123",
+    "role": "user",
+    "phone": "+1-555-0002",
+    "address": "Plot no 4, Kolhapur, MH 416005"
+  },
+  {
+    "name": "Satyajit Patil",
+    "email": "satyajit@user.com",
+    "password": "user123",
+    "role": "user",
+    "phone": "+1-555-0003",
+    "address": "777, Fulewadi, Kolhapur, MH 416005"
+  },
+  {
+    "name": "Sandesh Lavhate",
+    "email": "sandesh@user.com",
+    "password": "user123",
+    "role": "user",
+    "phone": "+1-555-0004",
+    "address": "321 Shopper Road, Pune City, PC 54321"
+  },
+  {
+    "name": "Om Shah",
+    "email": "om@test.com",
+    "password": "user123",
+    "role": "user",
+    "phone": "+1-555-0005",
+    "address": "654 Market Street, Mumbai, MB 67890"
+  }
+]
